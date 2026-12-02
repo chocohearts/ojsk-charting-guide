@@ -21,3 +21,5 @@ You want to play your chart, but when it gets to the info card, you noticed that
 
 To add the 9-second delay, do it on an external website such as [Melobytes](https://melobytes.com/en/app/add_silence_to_audio) and once you hit play, it gives you time to wait for the chart like normal! Official resources use this too, so yeah.
 
+## Make your chart fun
+OpenSekai allows you to add decorative notes (notes for visual purposes, no need to tap), colored guides (by HEX code), and note speed ratio. Why not make it more visual-appealing, I say?
